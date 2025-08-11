@@ -1,0 +1,1 @@
+Import this folder in Vercel as a new project. Build: vite build, Output dir: dist.
